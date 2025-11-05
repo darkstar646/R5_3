@@ -65,7 +65,7 @@ public class Digit extends MyFrame2 {
 }
 */
 
-public class Digit extends MyFrame2 {
+/*public class Digit extends MyFrame2 {
 
     public int getDigit(int n, int k) {
         // TODO: 正の整数 n の k 桁目を数字返す(※桁 k は 1 オリジン)
@@ -100,3 +100,4 @@ public class Digit extends MyFrame2 {
     }
 
 }
+*/
